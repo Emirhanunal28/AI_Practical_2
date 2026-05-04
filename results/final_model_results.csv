@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score
+Artificial Neural Network,0.8571,0.8555,0.8571,0.854
+Random Forest,0.8095,0.8194,0.8095,0.8121
+k-Nearest Neighbors,0.873,0.8721,0.873,0.8713
